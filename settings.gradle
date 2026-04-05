@@ -1,0 +1,8 @@
+rootProject.name = 'ledger-flow'
+
+include 'services:api-gateway'
+ include 'services:transfer-service'
+ include 'services:ledger-service'
+
+include 'libs:events'
+include 'libs:common'
